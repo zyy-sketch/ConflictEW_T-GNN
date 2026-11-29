@@ -4,9 +4,13 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "conflict-ew-kalman"
-version = "1.0.0"
+version = "2.0.0"
 description = "Reproducible conflict early-warning pipeline: Kalman-filter signal extraction + XGBoost with blocked temporal CV"
 requires-python = ">=3.13"
+authors = [
+    { name = "Jinmei Lu", email = "emmaljm20@163.com" },
+    { name = "Yang Zhou", email = "1461536272@qq.com" },
+]
 # 下限与 requirements.txt/requirements.lock 对齐（论文 Reproducibility 声明）
 dependencies = [
     "numpy>=2.5",
@@ -19,6 +23,7 @@ dependencies = [
     "PyYAML>=6.0",
     "requests>=2.31",
     "xlrd>=2.0.1",
+    "openpyxl>=3.1",
 ]
 
 [project.optional-dependencies]
